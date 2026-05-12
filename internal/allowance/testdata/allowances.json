@@ -1,0 +1,12 @@
+[
+  {
+    "name": "tmp-delete",
+    "selectors": [{"executable": "rm", "target_role": "delete_target", "path_prefix": "/tmp/", "requires_certainty": true}],
+    "adjustment": {"severity_delta": -1, "reason": "temporary workspace cleanup"}
+  },
+  {
+    "name": "trusted-domain",
+    "selectors": [{"domain": "example.com"}],
+    "adjustment": {"severity_delta": -1, "reason": "trusted domain"}
+  }
+]

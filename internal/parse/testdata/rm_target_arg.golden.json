@@ -1,0 +1,100 @@
+{
+  "assignments": [],
+  "diagnostics": null,
+  "dialect": "bash",
+  "edges": [],
+  "normalized": "rm /tmp/a",
+  "raw": "rm /tmp/a",
+  "redirections": [],
+  "substitutions": [],
+  "tokens": [
+    {
+      "value": "rm",
+      "role": "executable",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 2,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 3
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "rm",
+      "role": "pipeline_segment",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 2,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 3
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "/tmp/a",
+      "role": "argument",
+      "span": {
+        "start_offset": 3,
+        "end_offset": 9,
+        "start_line": 1,
+        "start_col": 4,
+        "end_line": 1,
+        "end_col": 10
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    }
+  ],
+  "uncertainties": [],
+  "units": [
+    {
+      "id": "u1",
+      "kind": "simple_command",
+      "text": "rm /tmp/a",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 9,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 10
+      },
+      "executable": {
+        "text": "rm",
+        "span": {
+          "start_offset": 0,
+          "end_offset": 2,
+          "start_line": 1,
+          "start_col": 1,
+          "end_line": 1,
+          "end_col": 3
+        }
+      },
+      "args": [
+        {
+          "text": "/tmp/a",
+          "span": {
+            "start_offset": 3,
+            "end_offset": 9,
+            "start_line": 1,
+            "start_col": 4,
+            "end_line": 1,
+            "end_col": 10
+          }
+        }
+      ]
+    }
+  ]
+}

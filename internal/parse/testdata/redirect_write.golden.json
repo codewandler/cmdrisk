@@ -1,0 +1,147 @@
+{
+  "assignments": [],
+  "diagnostics": null,
+  "dialect": "bash",
+  "edges": [],
+  "normalized": "echo hi \u003e /tmp/a",
+  "raw": "echo hi \u003e /tmp/a",
+  "redirections": [
+    {
+      "unit_id": "u1",
+      "operator": "\u003e",
+      "target_text": "/tmp/a",
+      "span": {
+        "start_offset": 8,
+        "end_offset": 16,
+        "start_line": 1,
+        "start_col": 9,
+        "end_line": 1,
+        "end_col": 17
+      },
+      "certain": true
+    }
+  ],
+  "substitutions": [],
+  "tokens": [
+    {
+      "value": "\u003e",
+      "role": "redirect_operator",
+      "span": {
+        "start_offset": 8,
+        "end_offset": 8,
+        "start_line": 1,
+        "start_col": 9,
+        "end_line": 1,
+        "end_col": 9
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "/tmp/a",
+      "role": "redirect_target",
+      "span": {
+        "start_offset": 10,
+        "end_offset": 16,
+        "start_line": 1,
+        "start_col": 11,
+        "end_line": 1,
+        "end_col": 17
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "echo",
+      "role": "executable",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 4,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 5
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "echo",
+      "role": "pipeline_segment",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 4,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 5
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "hi",
+      "role": "argument",
+      "span": {
+        "start_offset": 5,
+        "end_offset": 7,
+        "start_line": 1,
+        "start_col": 6,
+        "end_line": 1,
+        "end_col": 8
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    }
+  ],
+  "uncertainties": [],
+  "units": [
+    {
+      "id": "u1",
+      "kind": "simple_command",
+      "text": "echo hi",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 7,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 8
+      },
+      "executable": {
+        "text": "echo",
+        "span": {
+          "start_offset": 0,
+          "end_offset": 4,
+          "start_line": 1,
+          "start_col": 1,
+          "end_line": 1,
+          "end_col": 5
+        }
+      },
+      "args": [
+        {
+          "text": "hi",
+          "span": {
+            "start_offset": 5,
+            "end_offset": 7,
+            "start_line": 1,
+            "start_col": 6,
+            "end_line": 1,
+            "end_col": 8
+          }
+        }
+      ]
+    }
+  ]
+}

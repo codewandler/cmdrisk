@@ -1,0 +1,42 @@
+version: "3"
+
+tasks:
+  default:
+    desc: Show available tasks
+    cmds:
+      - task --list
+
+  install:
+    desc: Build and install cmdrisk binary to $GOBIN (or $GOPATH/bin)
+    cmds:
+      - go install ./cmd/cmdrisk
+
+  build:
+    desc: Build cmdrisk binary in the project directory
+    cmds:
+      - go build -o cmdrisk ./cmd/cmdrisk
+
+  test:
+    desc: Run all tests
+    cmds:
+      - go test ./...
+
+  test:race:
+    desc: Run all tests with race detector
+    cmds:
+      - go test -race ./...
+
+  test:verbose:
+    desc: Run all tests with verbose output
+    cmds:
+      - go test -v ./...
+
+  lint:
+    desc: Run go vet
+    cmds:
+      - go vet ./...
+
+  clean:
+    desc: Remove built binary
+    cmds:
+      - rm -f cmdrisk

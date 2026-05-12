@@ -1,0 +1,163 @@
+{
+  "assignments": [],
+  "diagnostics": null,
+  "dialect": "bash",
+  "edges": [],
+  "normalized": "cat \u003c\u003cEOF\n/tmp/a\nEOF",
+  "raw": "cat \u003c\u003cEOF\n/tmp/a\nEOF",
+  "redirections": [
+    {
+      "unit_id": "u1",
+      "operator": "\u003c\u003c",
+      "target_text": "EOF",
+      "span": {
+        "start_offset": 4,
+        "end_offset": 20,
+        "start_line": 1,
+        "start_col": 5,
+        "end_line": 3,
+        "end_col": 4
+      },
+      "certain": true
+    }
+  ],
+  "substitutions": [],
+  "tokens": [
+    {
+      "value": "\u003c\u003c",
+      "role": "redirect_operator",
+      "span": {
+        "start_offset": 4,
+        "end_offset": 4,
+        "start_line": 1,
+        "start_col": 5,
+        "end_line": 1,
+        "end_col": 5
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "EOF",
+      "role": "redirect_target",
+      "span": {
+        "start_offset": 6,
+        "end_offset": 9,
+        "start_line": 1,
+        "start_col": 7,
+        "end_line": 1,
+        "end_col": 10
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "EOF",
+      "role": "heredoc_delimiter",
+      "span": {
+        "start_offset": 6,
+        "end_offset": 9,
+        "start_line": 1,
+        "start_col": 7,
+        "end_line": 1,
+        "end_col": 10
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "/tmp/a\n",
+      "role": "heredoc_body",
+      "span": {
+        "start_offset": 10,
+        "end_offset": 20,
+        "start_line": 2,
+        "start_col": 1,
+        "end_line": 3,
+        "end_col": 4
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "cat",
+      "role": "executable",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 3,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 4
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    },
+    {
+      "value": "cat",
+      "role": "pipeline_segment",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 3,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 4
+      },
+      "unit_id": "u1",
+      "quoted": false,
+      "expansion": "none",
+      "certain": true
+    }
+  ],
+  "uncertainties": [
+    {
+      "code": "unsupported_construct",
+      "message": "heredoc body may contain executable-looking text that is not executed at parse time",
+      "span": {
+        "start_offset": 10,
+        "end_offset": 20,
+        "start_line": 2,
+        "start_col": 1,
+        "end_line": 3,
+        "end_col": 4
+      }
+    }
+  ],
+  "units": [
+    {
+      "id": "u1",
+      "kind": "simple_command",
+      "text": "cat",
+      "span": {
+        "start_offset": 0,
+        "end_offset": 3,
+        "start_line": 1,
+        "start_col": 1,
+        "end_line": 1,
+        "end_col": 4
+      },
+      "executable": {
+        "text": "cat",
+        "span": {
+          "start_offset": 0,
+          "end_offset": 3,
+          "start_line": 1,
+          "start_col": 1,
+          "end_line": 1,
+          "end_col": 4
+        }
+      }
+    }
+  ]
+}
